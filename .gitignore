@@ -1,0 +1,24 @@
+# Secrets and local machine clutter
+.env
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Large/raw data artifacts kept locally, regenerated or documented elsewhere
+review-New_York.json.gz
+meta-New_York.json.gz
+/index.html
+nyc_places.csv
+data/foursquare_tsmc2014/dataset_tsmc2014.zip
+data/foursquare_tsmc2014/dataset_tsmc2014/
+data/foursquare_tsmc2014/nyc_checkins.csv
+data/interactions/ucsd_google_local_interactions.csv
+data/model_training/
+data/model_outputs/
+data/retrieval/
+
+# Keep small summaries/metrics, but ignore bulky rerun outputs by default
+data/evaluation/ab_simulation_results.csv

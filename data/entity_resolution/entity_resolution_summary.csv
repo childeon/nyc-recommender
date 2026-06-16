@@ -1,0 +1,9 @@
+metric,value
+foursquare_culture_core_venues,5993
+google_catalog_places,944
+venues_with_candidate_match,1916
+unmatched_venues,4077
+high_confidence_best_matches,168
+medium_confidence_best_matches,257
+low_confidence_best_matches,586
+review_confidence_best_matches,905

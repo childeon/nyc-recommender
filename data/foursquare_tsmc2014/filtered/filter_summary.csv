@@ -1,0 +1,13 @@
+metric,value
+raw_checkins,227428
+filtered_checkins,112251
+culture_core_checkins,37615
+dropped_checkins,115177
+raw_venues,38333
+filtered_venues,21248
+culture_core_venues,5993
+dropped_venues,17180
+raw_categories,251
+filtered_categories,163
+culture_core_categories,75
+dropped_categories,88

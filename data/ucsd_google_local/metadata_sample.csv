@@ -1,0 +1,201 @@
+gmap_id,name,address,latitude,longitude,category,avg_rating,num_of_reviews,state
+0x89c24469c758686b:0x641f5b84cb9bedfa,A-Top Insurance,"A-Top Insurance, 1009 Brighton Beach Ave, Brooklyn, NY 11235",40.5782537,-73.9591269,Insurance broker|Insurance agency,2.0,4,Open ⋅ Closes 6PM
+0x89c25fc9494dce47:0x6d63c807b59a55,T-Mobile,"T-Mobile, 3923 103rd St, Queens, NY 11368",40.750146099999995,-73.8625356,Cell phone store|Electronic parts supplier|Electronics store|Telecommunications service provider|Telephone company,3.5,95,Open ⋅ Closes 8PM
+0x89c259992463b6e1:0x4a601a43752541dd,Ace Hardware,"Ace Hardware, 130 4th Ave, New York, NY 10003",40.7331818,-73.9902006,Hardware store|Building materials store|Electrical supply store|Home improvement store|Plumbing supply store,3.4,8,Permanently closed
+0x89d14bf74320aea5:0x720261cd8960f8cd,"Agricultural Consulting Services, Inc.","Agricultural Consulting Services, Inc., 370 Summit Point Dr, Henrietta, NY 14467",43.054743099999996,-77.6491365,Corporate office,3.0,1,Open ⋅ Closes 5PM
+0x89d0bd8d2df8d10f:0x77a8f349f40492fa,Long Point,"Long Point, Ledyard, NY 13026",42.7156261,-76.7102269,Peninsula,5.0,1,
+0x89d0be3bcc338707:0x3e3d9bf1247ba191,Chef Chucks Table,"Chef Chucks Table, 6128 NY-89, Ovid, NY 14521",42.7279236,-76.7650989,Diner,4.7,3,Permanently closed
+0x89d0ba60bb7d710f:0x877e749ac7f9304a,Gillespie Chevrolet Parts,"Gillespie Chevrolet Parts, 128 Cayuga St, Union Springs, NY 13160",42.8404868,-76.6923774,Auto parts store,4.6,18,Open ⋅ Closes 8PM
+0x89e841975461fb8f:0x16df15574a663326,Garbe Associates Insurance,"Garbe Associates Insurance, 655 NY-25A, Mt Sinai, NY 11766",40.937405399999996,-73.01367479999999,Auto insurance agency|Home insurance agency|Insurance agency|Insurance company|Motorcycle insurance agency|Renter's insurance agency,5.0,15,Open ⋅ Closes 5PM
+0x89c25edecfa4856b:0xcf6562424fd0e7fb,Olympian Home Services,"Olympian Home Services, 47-1 Greenpoint Ave, Sunnyside, NY 11104",40.74273,-73.91763449999999,Home inspector|Water testing service,5.0,8,Open ⋅ Closes 9PM
+0x89c244688b7609cd:0x205e2d8d173dd35e,Arcana Juventa Anti-Aging Spa,"Arcana Juventa Anti-Aging Spa, 14 Brighton 11th St, Brooklyn, NY 11235",40.5821298,-73.95633289999999,Spa|Waterproofing company,4.1,15,Permanently closed
+0x89c264cbc4f92a99:0x613e45a149c3c9f,East Rockaway High School,"East Rockaway High School, 443 Ocean Ave, East Rockaway, NY 11518",40.6461997,-73.6577784,High school|School,3.6,8,
+0x89c245304be5f1d3:0xd4466b583d8a6d6d,Edelstein David MD,"Edelstein David MD, 1301 57th St, Brooklyn, NY 11219",40.6304987,-73.9964114,Doctor,5.0,7,
+0x89c24560ef2040d1:0xc11118fec2448e53,Huntington Learning Center Bay Ridge,"Huntington Learning Center Bay Ridge, 514 86th St, Brooklyn, NY 11209",40.6210678,-74.0259758,Tutoring service|Learning center,4.4,7,Open ⋅ Closes 8:30PM
+0x89c244a754d80679:0x1c22a8eb23c708e6,Meyers & Saxon,"Meyers & Saxon, 3620 Quentin Rd, Brooklyn, NY 11234",40.614854,-73.936021,Attorney,1.5,2,Open now
+0x89c24498903891c5:0x8cb78bd7dfbf4cf6,BK Pilates,"BK Pilates, 3032 Nostrand Ave., Brooklyn, NY 11229",40.6103482,-73.9439766,Gym,4.8,8,
+0x89c3b5606048fd35:0x372ca4b707b21213,Horizon Health Care Staffing,"Horizon Health Care Staffing, 101 Ellis St # M, Staten Island, NY 10307",40.5176696,-74.242485,Employment agency,3.9,8,Open now
+0x89c259b974f26277:0xc413843853ee7b4,Dandelion Chocolate,"Dandelion Chocolate, 180 9th Ave, New York, NY 10011",40.745213799999995,-74.0019603,Chocolate artisan,5.0,4,Permanently closed
+0x89c2f6146dd4b907:0x5a6b44a7f6b8a76c,NYC Parking Manhattan Avenue. Garage Corporation.,"NYC Parking Manhattan Avenue. Garage Corporation., 470 Manhattan Ave, New York, NY 10026",40.8073045,-73.9546364,Parking garage,3.7,8,Open 24 hours
+0x89c2f6163ac2864f:0xa4213a2f66c15d8f,"Seligman Fountain - ""Bear and Faun""","Seligman Fountain - ""Bear and Faun"", 5-11 Morningside Ave, New York, NY 10026",40.8041844,-73.9587018,Sculpture,4.5,4,Open ⋅ Closes 1AM
+0x89d1267f070c18ed:0x3b95060d0f9a3da3,Catholic Charities,"Catholic Charities, 120 N Main St #40, Canandaigua, NY 14424",42.891354799999995,-77.2848611,Charity,4.2,5,
+0x89d115761d17da69:0xc23af45ff54cacfd,Clar's Collision,"Clar's Collision, 4778 Honeoye Business Park, Honeoye, NY 14471",42.7922052,-77.50846299999999,Auto body shop,4.8,18,Open ⋅ Closes 5PM
+0x89d1749745de9099:0xec64402f32ca79ca,Lighthouse Wesleyan Church,"Lighthouse Wesleyan Church, 101 S Lackawanna St, Wayland, NY 14572",42.5659894,-77.5901045,Wesleyan church,4.6,14,Closed ⋅ Opens 9AM Sun
+0x89d13d39710cbdf9:0x86bf3c0c616dd2f1,Bristol Town Justice,"Bristol Town Justice, 6740 Co Rd 32, Canandaigua, NY 14424",42.809439999999995,-77.393277,City government office,5.0,1,Closes soon ⋅ 12PM ⋅ Opens 9AM Fri
+0x89d13fd0bc4468e1:0x1a81c620f5086b11,Honeoye Creek Wildlife Management Area,"Honeoye Creek Wildlife Management Area, 9033 Ashley Rd, Livonia, NY 14487",42.8065711,-77.5257429,Nature preserve|Park,4.7,7,
+0x4cca29cd673429e3:0xb7e75d4e39751f0d,Bay Brokerage Inc,"Bay Brokerage Inc, 100 Walnut St, Champlain, NY 12919",44.9850862,-73.43497219999999,Customs broker,3.8,4,Open now
+0x89ef5355d0e2f541:0x41553b2f9e7dabc0,Strawberry Fields Flowers & Gifts,"Strawberry Fields Flowers & Gifts, 697 NY-27, Montauk, NY 11954",41.033483499999996,-71.94657839999999,Florist|Gift shop,4.3,26,Open ⋅ Closes 5PM
+0x89c2446183e90a7d:0x4be9cc56852c02f4,Michael Petrushansky CPA PC,"Michael Petrushansky CPA PC, 2606 E 15th St #305, Brooklyn, NY 11235",40.5876117,-73.9545243,Tax preparation|Accounting firm|Bookkeeping service|Business to business service|Payroll service,4.7,38,Open ⋅ Closes 5PM
+0x89c25923cbb1c20d:0xd9edcb0a146ba104,VeganPro Sweets NYC,,40.7056494,-73.97794019999999,Dessert shop|Service establishment,5.0,13,Open 24 hours
+0x89c25be185b7f303:0x35067783e8ba88ea,"Ed Khoury, MD, FACOG","Ed Khoury, MD, FACOG, 111 Broadway #1405, New York, NY 10006",40.70856,-74.0114169,Obstetrician-gynecologist|Plastic surgeon,4.5,18,Open ⋅ Closes 6PM
+0x89c2606abcbef651:0x192d4c8303c9d2dc,Yong le 99 discount inc,"Yong le 99 discount inc, 46-02 Kissena Blvd, Queens, NY 11355",40.7504833,-73.8191954,Home goods store,4.3,4,Open ⋅ Closes 8PM
+0x89c261f0f04c1275:0x80103de85221a9f7,Bobby & Paws Pet Studio,"Bobby & Paws Pet Studio, 43-31 209th St, Bayside, NY 11361",40.7592667,-73.7744676,Pet groomer|Dog day care center|Pet sitter,4.9,28,Open ⋅ Closes 7:30PM
+0x89c260588f41701d:0xff1f6fca9dd1163,Jewel Pharmacy,"Jewel Pharmacy, 70-51 Parsons Blvd, Fresh Meadows, NY 11365",40.7312851,-73.81015,Pharmacy,3.9,26,Open ⋅ Closes 7PM
+0x89c2448f00c1cc01:0x411eab1d0b0c7cdc,Ultimate Hair Designs,"Ultimate Hair Designs, 2174 E 21st St, Brooklyn, NY 11229",40.599781,-73.9505575,Beauty salon,5.0,8,
+0x89c244a57b66a5c5:0x77c8400ea8a66c4,Vitarose Corporation of America,"Vitarose Corporation of America, 2615 Nostrand Ave., Brooklyn, NY 11210",40.6208561,-73.9454653,Awning supplier,4.8,4,Open ⋅ Closes 5PM
+0x89de0a694a5c91ab:0x756d1597255f5c32,Albany Pest Control,,42.6148518,-73.957061,Pest control service|Service establishment,4.8,4,Open ⋅ Closes 6PM
+0x89d312ddf59a0f5d:0x390231d9697396d3,Evans Bank,"Evans Bank, 925 Elmwood Ave, Buffalo, NY 14222",42.922366,-78.8768454,Bank,3.5,8,Open ⋅ Closes 5PM
+0x89d36d3c5ff4993b:0x41d2139c827a1530,Empire Visionworks Delaware Consumer Square,"Empire Visionworks Delaware Consumer Square, 2680 Delaware Ave ste c, Buffalo, NY 14216",42.957384,-78.869965,Optometrist|Contact lenses supplier|Optician|Sunglasses store,3.2,17,Open ⋅ Closes 7PM
+0x89d36b5e7b976271:0x6d8c9bbe8d8fc1ae,Pirates Island,"Pirates Island, Grand Island, NY 14072",42.964304299999995,-78.9339954,Island,4.8,4,
+0x89d30d8e0063cb67:0x3abf21a6b47135e9,Industrial Support Inc,"Industrial Support Inc, 36 Depot St, Buffalo, NY 14206",42.883686,-78.8270616,Manufacturer,3.7,3,Open ⋅ Closes 11PM
+0x89d36ce30f435a0b:0x653dafeefe71be49,Buffalo Bearings Inc,"Buffalo Bearings Inc, 1175 Military Rd, Kenmore, NY 14217",42.969322999999996,-78.886884,Bearing supplier,5.0,18,Open ⋅ Closes 7PM
+0x89d36f77be13e4b7:0x5ff74f66acb6896e,Thruway Inc.,"Thruway Inc., 2910 Niagara Falls Blvd, North Tonawanda, NY 14120",43.0851149,-78.88717009999999,Distribution service,3.7,3,Open ⋅ Closes 5PM
+0x89d30da32e9c2f95:0x270fd677122edb9c,Niagara Metals,"Niagara Metals, 766 New Babcock St #2202, Buffalo, NY 14206",42.8838684,-78.8252917,Scrap metal dealer,5.0,3,Open ⋅ Closes 4:30PM
+0x89c261f60bdf13db:0x38da730e4687a97b,Dunkin',"Dunkin', 4008 Bell Blvd, Queens, NY 11361",40.7639851,-73.77142979999999,Coffee shop|Bagel shop|Bakery|Breakfast restaurant|Donut shop|Fast food restaurant|Takeout Restaurant,3.5,8,Open ⋅ Closes 7PM
+0x89c259aa3f489ac9:0x7d6f42c6617b5fe0,N.G. Slater Corporation,"N.G. Slater Corporation, 42 W 38th St Suite 901, New York, NY 10018",40.7515309,-73.9847935,Promotional products supplier|Commercial printer|Marketing consultant|Screen printer,5.0,2,Open ⋅ Closes 5PM
+0x89c25900f1b107d3:0xc833235730c8d608,Puppies Behind Bars,"Puppies Behind Bars, 263 W 38th St #4E, New York, NY 10018",40.7545523,-73.99085389999999,Dog trainer|Charity,4.2,15,Open ⋅ Closes 5PM
+0x89c24ba6eb4049d7:0x68e00ffc65d50cad,Staten Island Pool Rescue,"Staten Island Pool Rescue, 4600 Amboy Rd, Staten Island, NY 10312",40.5416678,-74.1656897,Swimming pool repair service,5.0,2,Open ⋅ Closes 5PM
+0x89c24db1e85d8923:0x1caa5c3f1a1c66cc,"Express Pool Service, Corp","Express Pool Service, Corp, 358 Union Ave, Staten Island, NY 10303",40.6276176,-74.1581341,Swimming pool contractor,4.9,78,Open ⋅ Closes 5PM
+0x89de391de9c094f5:0x13dfa43c3c56ca2d,Driscoll RD Kayak Access point,"Driscoll RD Kayak Access point, 45 Driscoll Rd, Saratoga Springs, NY 12866",43.036336399999996,-73.7934678,Nature preserve,4.8,5,Open now
+0x89def333e1319cd5:0x3a2f5c0320efb148,Top Flight Painting LLC,"Top Flight Painting LLC, 2584 NY-29, Johnstown, NY 12095",43.0197126,-74.336821,Painter,5.0,2,Open ⋅ Closes 9PM
+0x89dfc6ffff74dfa9:0x57f299acd5653253,Viele Pond,"Viele Pond, Warrensburg, NY 12885",43.4266906,-73.7955869,Lake,4.0,8,
+0x89de48295f41a02d:0xe84db274caffa062,Gateway House of Peace,"Gateway House of Peace, 479 Rowland St, Ballston Spa, NY 12020",43.059594399999995,-73.8509806,Non-profit organization|Charity|Hospice|Volunteer organization,4.7,6,Open 24 hours
+0x89de3729a7da46b1:0x6b996afc3b58cd54,John Vincek Farm,"John Vincek Farm, 89 Smith Bridge Rd, Saratoga Springs, NY 12866",43.117914999999996,-73.7558018,Farm,4.9,18,
+0x89dda1ebdac5b47f:0x2956ad04df07ee38,Tivoli Bays Management Area Parking,"Tivoli Bays Management Area Parking, Tivoli, NY 12583",42.0360978,-73.89546109999999,Park,4.5,2,Open now
+0x89c25b1aecd3bf45:0x81f4debe032acde,ChatterBoss - Virtual Assistants on Demand,,40.7058384,-74.0080675,Virtual office rental|Service establishment,4.6,8,Open 24 hours
+0x89c258ffaeaba947:0x8355860772a595a9,Raffaello Kosher Pizza,"Raffaello Kosher Pizza, 37 W 46th St, New York, NY 10036",40.7568723,-73.9804268,Restaurant,3.4,8,
+0x89c25cf93b554635:0x783e8faf8c4d20ba,New Lots Av/Malta St,"New Lots Av/Malta St, Brooklyn, NY 11207",40.660519,-73.895927,Bus stop,4.0,1,
+0x89da62156e724777:0xaa37cd7866b1a224,Holcomb's Collision Services,"Holcomb's Collision Services, 1022 NY-79, Richford, NY 13835",42.3560697,-76.1986936,Auto body shop,4.9,18,Open ⋅ Closes 5PM
+0x89da58957cc72237:0x3ff8002e403a259b,Triangle Town Justice Court,"Triangle Town Justice Court, 2612 Liberty St, Whitney Point, NY 13862",42.3272305,-75.96922599999999,City courthouse,2.0,8,Closed ⋅ Opens 9AM Fri
+0x89da5c560e390731:0x9f407e656a5135d1,Danny's Auto Repairing,"Danny's Auto Repairing, 527 Front Street Exd, Marathon, NY 13803",42.4327111,-76.03262339999999,Auto repair shop,5.0,1,Open now
+0x89da59527f94ed8b:0x56eec8454745e39d,Whitney Point Tool Rental,"Whitney Point Tool Rental, 8308 NY-79, Whitney Point, NY 13862",42.325186599999995,-75.9539255,Equipment rental agency,4.8,8,Open ⋅ Closes 5PM
+0x89da5bea3c1211ab:0x880a62a3cac502ee,Merrill Creek,"Merrill Creek, Triangle, NY 13862",42.4025727,-75.9713118,River,5.0,1,
+0x89da58c1e43bf455:0xa22e7b40413fae4f,Mike Stolarcyk Inc,"Mike Stolarcyk Inc, 2673 US-11, Whitney Point, NY 13862",42.3195206,-75.95497569999999,Used car dealer,4.6,24,Open ⋅ Closes 5PM
+0x89d14b4a2a8d29df:0x517addfa157b7f57,UFC,"UFC, 271 E River Rd, Rochester, NY 14623",43.1145946,-77.6334205,Corporate office,5.0,1,
+0x89d13b0150f6e8ad:0xeccff7d0d127cf1f,Village Beauty Salon,"Village Beauty Salon, 24 Maple Ave, Bloomfield, NY 14469",42.898966699999995,-77.417318,Beauty salon|Nail salon,5.0,7,Open ⋅ Closes 5PM
+0x89d13b01a0de3727:0x7679887f56fb9b75,Bloomers Floral & Gift,"Bloomers Floral & Gift, 6 Main St, Bloomfield, NY 14469",42.901787,-77.420509,Florist|Flower delivery|Flower designer|Gift shop|Wedding service,4.9,45,Opens soon ⋅ 9AM
+0x89d147f8a76bc82b:0x7004f32831e7ef89,Lima Bottle & Can Recycling Center,"Lima Bottle & Can Recycling Center, 7510 E Main St, Lima, NY 14485",42.908693799999995,-77.6010945,Recycling center,4.5,2,Closed ⋅ Opens 10AM
+0x89c25b58131acfef:0x580e1d68e7d0eec1,Kolonya Carré,"Kolonya Carré, 169 7th Ave, Brooklyn, NY 11215",40.6719079,-73.9771489,Cosmetics store,5.0,8,Closed ⋅ Opens 12PM
+0x89c2446962b02a1b:0x2292cded32abea27,K B Laundromat,"K B Laundromat, 3079 Brighton 14th St, Brooklyn, NY 11235",40.5779451,-73.9558196,Laundromat|Laundry service,4.0,28,Open ⋅ Closes 7PM
+0x89c244427d3e2c19:0xc1dbf7d8e71d7201,Casa Malinche,"Casa Malinche, 3078 Coney Island Ave, Brooklyn, NY 11235",40.581086,-73.960139,Mexican restaurant,4.4,7,Permanently closed
+0x89c25a4916262c47:0x66e546cd012096f8,"Angelo G. Ferrieri, DC","Angelo G. Ferrieri, DC, 26 Court St #1905, Brooklyn, NY 11201",40.6933449,-73.99097069999999,Chiropractor,5.0,15,Closed ⋅ Opens 7:30AM Fri
+0x89c25938687be48f:0x37b06cb9abd28e7c,Mike's Hot Honey,"Mike's Hot Honey, 67 West St #201, Brooklyn, NY 11222",40.7287306,-73.9599564,Food products supplier|Wholesaler,4.6,8,Closed ⋅ Opens 9AM
+0x89c2946019504751:0x55b677bfc8e7e924,Tarrytown Jewelers,"Tarrytown Jewelers, 273 N Central Ave, Hartsdale, NY 10530",41.0268014,-73.7931598,Watch store|Coin dealer|Diamond buyer|Jewelry appraiser|Jewelry buyer|Jewelry designer|Jewelry repair service|Jewelry store|Watch repair service,4.7,67,Closed ⋅ Opens 10AM
+0x89c259ac39e91d7b:0x639357d22ed06a46,Living New York,"Living New York, 225 W 35th St 14th floor, New York, NY 10001",40.752281599999996,-73.99113369999999,Real estate agency,4.5,128,Opens soon ⋅ 8:30AM
+0x89c259939c21b365:0x8fdf81cd33119058,Dolce Gelateria,"Dolce Gelateria, 33 Barrow St, New York, NY 10014",40.7322868,-74.0032653,Ice cream shop,4.6,16,Permanently closed
+0x89d9f7a555555569:0x17e30b152e2771b5,Peregrine Senior Living at Onondaga Hill,"Peregrine Senior Living at Onondaga Hill, 4701 Peregrine Way, Syracuse, NY 13215",43.001761599999995,-76.1904167,Assisted living facility,4.6,8,Open 24 hours
+0x89c24e88142dd70f:0xa2341babdb0ffee6,Acuphysio Acupuncture and Physical Therapy,"Acuphysio Acupuncture and Physical Therapy, 1428 Victory Blvd, Staten Island, NY 10301",40.613915,-74.11110029999999,Acupuncture clinic|Physical therapy clinic,4.9,68,Closed ⋅ Opens 8AM
+0x89c25fed32a2f063:0x65b5e5b32904c231,Queens Towing Service,,40.7111284,-73.8737544,Towing service|Service establishment,3.9,55,Open 24 hours
+0x89c261649ab4b557:0xa4074e59f318986a,Corporate Concrete Corp.,,40.7014377,-73.8202246,Concrete contractor|Service establishment,5.0,6,Closed ⋅ Opens 9AM
+0x89c260da01942c5b:0x95b680d85f2cd860,Guardian Gate Co Inc,"Guardian Gate Co Inc, 9541 Tuckerton St, Queens, NY 11433",40.6995249,-73.80023609999999,Contractor,4.9,47,Closed ⋅ Opens 7AM
+0x89c2646bf1753b03:0x7647e42632f0e069,Auntie Anne's,"Auntie Anne's, 1129 Green Acres Rd S, Valley Stream, NY 11581",40.662519599999996,-73.7193483,Pretzel store,4.0,8,Closed ⋅ Opens 11AM
+0x89c2f5c13e9da119:0x212844945b581390,Kramer Pharmacy,"Kramer Pharmacy, 309 St Ann's Ave, Bronx, NY 10454",40.808793699999995,-73.9164862,Pharmacy,3.5,8,Closed ⋅ Opens 8AM
+0x89c2f5c3caef3fb5:0xb7f855503b4bc974,Kennedy's Chicken & Sandwiches,"Kennedy's Chicken & Sandwiches, 495 E 138th St, Bronx, NY 10454",40.8080098,-73.9196171,Fast food restaurant,3.7,8,Closed ⋅ Opens 8AM
+0x89c2f5c5d18e47f7:0x8d9e4b3a51deb540,St Pius V Church,"St Pius V Church, St. Pius V's Church, 420 E 145th St, Bronx, NY 10454",40.813040799999996,-73.9189876,Catholic church|Religious goods store,5.0,8,Open ⋅ Closes 10:30PM
+0x89c2f5c9a454beeb:0xba2b17b1e3648fdc,D & R Electronic Inc,"D & R Electronic Inc, 2946 3rd Ave., Bronx, NY 10455",40.817836899999996,-73.91503019999999,Electronics store,4.0,2,
+0x89c2f3f43d64c9b5:0x80cd72a27f20a72c,P.S. 098 Shorac Kappock,"P.S. 098 Shorac Kappock, 512 W 212th St, New York, NY 10034",40.8678429,-73.9176573,School|Preschool,4.4,18,
+0x89c2f5d760d37d1d:0x4b68c4c93b29bd3e,Pantheon Properties - 399 Exterior,"Pantheon Properties - 399 Exterior, 399 Exterior Street, Bronx, NY 10451",40.817388799999996,-73.93175699999999,Parking lot|Real estate developer,3.0,2,
+0x89c2f4300e929ba1:0xe3dcd1b037643a06,P.S. X114 - Luis Llorens Torres Schools,"P.S. X114 - Luis Llorens Torres Schools, 1155 Cromwell Ave, Bronx, NY 10452",40.834847599999996,-73.92319359999999,School|Public educational institution,4.5,28,
+0x89c2f480a69a8725:0xe9146f0f8b0de888,Claudio's Lounge,"Claudio's Lounge, 566 E 187th St, Bronx, NY 10458",40.856010999999995,-73.8887788,Cocktail bar,4.3,3,
+0x89c25928463ca717:0x273291d876747a96,Lagoinha NYC - Q Studios LIC,"Lagoinha NYC - Q Studios LIC, 21-38 44th Rd, Queens, NY 11101",40.748447399999996,-73.9454574,Movie studio,4.3,14,Closed ⋅ Opens 10AM
+0x89c258536946c595:0xe522bec7ecde5698,Citibank ATM,"Citibank ATM, 661 8th Ave, New York, NY 10036",40.7581625,-73.99155,Bank|ATM,4.5,2,Open 24 hours
+0x89d94716b2736b7f:0xc18dbf2bccf73db4,Cardtronics ATM,"Cardtronics ATM, 148 N Genesee St, Utica, NY 13502",43.1089926,-75.2187574,ATM,4.0,1,
+0x89c25ba86dd7bc4f:0x9786efbce9217714,SoulCycle PKSP - Park Slope,"SoulCycle PKSP - Park Slope, 342 Flatbush Ave, Brooklyn, NY 11238",40.6761627,-73.9719561,Indoor cycling|Bicycle club|Gym|Physical fitness program,4.7,19,Closed ⋅ Opens 5:30AM
+0x89c259030492e913:0x2bb5e5d2c9cc9b68,sinreich group,"sinreich group, 205 E 42nd St, New York, NY 10017",40.750783999999996,-73.9737,Consultant,5.0,1,
+0x89c262619fa85083:0x3b558803b86025fa,Tony's Barber Shop,"Tony's Barber Shop, 265-07 Hillside Avenue, Glen Oaks, NY 11004",40.73865,-73.70348299999999,Barber shop,4.0,48,Closed ⋅ Opens 8:30AM
+0x89c25fa847c1aa23:0xa7d0d7a21260e5b4,"Jeff Putterman Realtor -- BRG, Inc. Jackson Heights Real Estate","Jeff Putterman Realtor -- BRG, Inc. Jackson Heights Real Estate, 78-27 37th Ave #5, Jackson Heights, NY 11372",40.749573,-73.887377,Real estate agents,5.0,35,Closed ⋅ Opens 8AM
+0x89c27b502bac1897:0xece94d8e099071a1,Coach Realtors | Rockville Centre,"Coach Realtors | Rockville Centre, 314 Sunrise Hwy, Rockville Centre, NY 11570",40.656940999999996,-73.64269809999999,Real estate agency,3.9,7,Closed ⋅ Opens 9:30AM
+0x89c2899b9c51b805:0x47132bb5664e5122,Lime Lite,"Lime Lite, 170 Middle Neck Rd, Great Neck, NY 11021",40.792462199999996,-73.732849,Grocery store,3.9,25,Closed ⋅ Opens 6AM
+0x89c259ba55dbde67:0x62f794b28b0f96fa,Ricky's NYC,"Ricky's NYC, 267 W 23rd St, New York, NY 10011",40.7451747,-73.997805,Beauty supply store|Cosmetics store|Costume store,4.0,17,
+0x89c2598eb0b90839:0x2b3c5161280e7169,Cafe Kristall,"Cafe Kristall, 70 Mercer St, New York, NY 10012",40.7224661,-74.000283,Cafe|Restaurant,5.0,1,
+0x89c25854af9f53f1:0x2552a8972427fa35,Liberty Theater,"Liberty Theater, 233 W 41st St, New York, NY 10036",40.756533399999995,-73.9886211,Movie theater,4.5,8,
+0x89c25a275e5088dd:0xb6ecb4eaa82d1180,dinkies,"dinkies, 118 Baxter St, New York, NY 10013",40.7179739,-73.9992591,Bakery|Dessert shop|Restaurant,5.0,3,Permanently closed
+0x89c25a1f38de4725:0x8b1d1cb7bcdf6415,Tribeca Health & Fitness,"Tribeca Health & Fitness, 107 Chambers St, New York, NY 10007",40.7151237,-74.00814419999999,Gym|Fitness center|Personal trainer,3.9,44,Permanently closed
+0x89c2598f2b2d1209:0x36a8d2731ab06956,Pylones,"Pylones, 69 Spring St, New York, NY 10012",40.7225533,-73.997519,Gift shop,4.6,7,Permanently closed
+0x89c2453dccf4bb57:0x245128324c66512e,Holey Donuts!,"Holey Donuts!, 101 7th Ave S, New York, NY 10014",40.7331487,-74.0028038,Donut shop,3.4,8,Permanently closed
+0x89c258b8e75311b5:0x745721b4d1be3147,V-Note,"V-Note, 1522 1st Ave, New York, NY 10075",40.772618,-73.952116,Vegan restaurant|Bistro|Kosher restaurant|Vegetarian restaurant,4.3,28,Permanently closed
+0x89c2598ee614a439:0xe4049088c18badc,Kate's Paperie,"Kate's Paperie, 561 Broadway, New York, NY 10012",40.7241621,-73.99834229999999,Store,4.3,3,
+0x89c259ad18b5436d:0xd322545a82bc38dd,Doonya,"Doonya, 1158 Broadway, New York, NY 10001",40.7446031,-73.988687,Physical fitness program|Dance company|Dance school,5.0,4,Permanently closed
+0x89c2599154c007f9:0xab0c5d65a9eec57d,The Vitamin Shoppe,"The Vitamin Shoppe, 375-a 6th Ave, New York, NY 10014",40.7331773,-74.0001249,Vitamin & supplements store|Health food store,4.7,3,Permanently closed
+0x89c25979ade562df:0x9bf3cde1dd5a4f9a,"Pomeranian Puppies, Boutique","Pomeranian Puppies, Boutique, 200 Riverside Dr, New York, NY 10025",40.793327999999995,-73.97616289999999,Pet store,3.9,14,Permanently closed
+0x89c2f4603275f4ad:0x188b60e72f26995d,Fairmount Playground,"Fairmount Playground, Fairmount Pl &, Prospect Ave, Bronx, NY 10460",40.842733599999995,-73.889594,Park|Tourist attraction,3.6,28,
+0x89c25fa92c86f85b:0x33dcb47c238364c3,"Arcia & Associates, P.C.","Arcia & Associates, P.C., 79-09 Roosevelt Ave 2nd floor, Queens, NY 11372",40.747543799999995,-73.8862437,Personal injury attorney|Criminal justice attorney|Divorce lawyer|Family law attorney|General practice attorney|Immigration & naturalization service|Immigration attorney|Law firm|Attorney|Legal services,4.5,208,Closed ⋅ Opens 9AM
+0x89c25fced6853cb7:0x77b16fd5e86f3ff9,Anor Laundromat,"Anor Laundromat, 4812 104th St, Corona, NY 11368",40.744634,-73.85921499999999,Laundromat,3.9,8,
+0x89c25fafb4947a01:0xc5cfab9bf296b6bb,One Stop Shop Market,"One Stop Shop Market, Jackson Heights, NY 11372",40.747780299999995,-73.87895,Convenience store,3.7,6,Closed ⋅ Opens 6AM
+0x89c25fc8703824bb:0xc93450c23f77695c,Laundromat,"Laundromat, 42-01 National St, Flushing, NY 11368",40.7473786,-73.8633595,Clothing store,5.0,2,Open 24 hours
+0x89c25f1dd521e559:0xa33f8c0f1173ddc,E&E Deli Grocery,"E&E Deli Grocery, 98-16 Corona Ave., Queens, NY 11368",40.744683599999995,-73.8645686,Grocery store,3.5,2,Closed ⋅ Opens 7AM
+0x89c25fc90f00bd29:0xa052655ccdc018d7,Norma’s Laundromat,"Norma’s Laundromat, 9931 Corona Ave., Flushing, NY 11368",40.7444075,-73.86200529999999,Laundromat,4.8,5,Closed ⋅ Opens 5:30AM
+0x89c259bd62498201:0xfc97894c3fea3619,Ave of The Americas/W 15 St,"Ave of The Americas/W 15 St, New York, NY 10011",40.7379264,-73.9963035,Bus stop,2.0,1,
+0x89d378d765488543:0x5601306939efe423,L P Nails & Spa,"L P Nails & Spa, 5770 S Transit Rd, Lockport, NY 14094",43.145123,-78.69868199999999,Nail salon,4.1,38,Temporarily closed
+0x89d30d4b4766ada9:0x19e15468a73377e,M & N Sales,"M & N Sales, 919 Kensington Ave, Buffalo, NY 14215",42.935117999999996,-78.81988199999999,Furniture store,3.7,24,Closed ⋅ Opens 10AM
+0x89d36cb8d518746d:0x66d5d8a0744aa681,Vulcan Mini Mart,"Vulcan Mini Mart, 132 Vulcan St, Buffalo, NY 14207",42.9591517,-78.9088616,Convenience store,4.3,18,Closed ⋅ Opens 7AM
+0x89d3728119237031:0xf9d8b78c1c4ca75b,Ben Franklin Elementary School,"Ben Franklin Elementary School, 500 Parkhurst Blvd, Buffalo, NY 14223",42.9727007,-78.832713,School,4.2,12,
+0x89d371b3f3d58a6f:0x5f72d09f83626fb7,West Summerset Apartments,"West Summerset Apartments, 1628, 65-107 W Summerset Ln, Buffalo, NY 14228",43.0437507,-78.8198165,Apartment complex,4.0,3,Closed ⋅ Opens 8:30AM
+0x89d36cfc9add2361:0xa4db349b4f107a94,Good and Fair Carting & Moving Co. Inc.,"Good and Fair Carting & Moving Co. Inc., 262 Woodward Ave #1539, Buffalo, NY 14217",42.9734468,-78.8886285,Moving and storage service,2.3,3,Closed ⋅ Opens 8AM
+0x89d311a72dcf4b41:0x69ee12bf9ceecf50,Lackawanna Steel Company,"Lackawanna Steel Company, Lackawanna, NY 14218",42.8074144,-78.84296909999999,Historical landmark,5.0,2,
+0x89c26278d8666df5:0x6a3429a4540bb2a7,"Jon-Paul DiMauro, MD","Jon-Paul DiMauro, MD, 7 Vermont Dr, New Hyde Park, NY 11042",40.7605371,-73.69293789999999,Orthopedic surgeon,4.6,18,
+0x89c2619b21dd455d:0xd422152e7d1920d3,FedEx OnSite,"FedEx OnSite, at Walgreens, 15934, Jamaica Ave, 11432",40.7034048,-73.7992742,Shipping service|Shipping and mailing service,2.0,8,Closed ⋅ Opens 7AM
+0x89c25e6f7afabb5f:0xd9d26e47d1c416d7,Sterling National Bank,"Sterling National Bank, 75-25 Metropolitan Ave, Queens, NY 11379",40.713189899999996,-73.87659289999999,Bank|ATM|Financial planner|Loan agency,2.1,15,Closed ⋅ Opens 9AM
+0x89c25f033d2454b3:0x2c92e65add4625e9,Kenya Forrester Book Store,"Kenya Forrester Book Store, 105-38 63rd Dr, Forest Hills, NY 11375",40.7332483,-73.8506945,Book store,5.0,1,
+0x89c25e4967b4c8f3:0x3970373b0c18b0b6,Central Queens Properties,"Central Queens Properties, 9131 Queens Blvd # 503, Queens, NY 11373",40.7336654,-73.8693688,Real estate agency,2.6,5,Closed ⋅ Opens 9AM
+0x89e8363049f05b3b:0xe7a43dca06b0032,Interstate Batteries of Greater Long Island,"Interstate Batteries of Greater Long Island, 85 Orville Dr #1, Bohemia, NY 11716",40.7763158,-73.1015334,Battery store,4.9,18,Closed ⋅ Opens 7AM
+0x89e82de44d77988d:0x9e1a168a1d454023,Pauls Upholstering,"Pauls Upholstering, 50 Corbin Ave, Bay Shore, NY 11706",40.7660024,-73.2924041,Upholstery shop,5.0,6,
+0x89e848a9d2b66491:0xf13887e5dd159963,Schuberts II Inc,"Schuberts II Inc, 2019 NY-112, Medford, NY 11763",40.807976499999995,-73.0022687,Car repair and maintenance,4.7,27,Closed ⋅ Opens 8AM
+0x89c28cd903f046df:0x476d7b1f75f51fac,House of Benz,"House of Benz, 1680 E 233rd St, Bronx, NY 10466",40.8878718,-73.8270242,Auto repair shop,4.3,27,Closed ⋅ Opens 9AM
+0x89c2f5c0d436b14d:0x1310dca1b14f5f7b,Thessalonica Court Apartments,"Thessalonica Court Apartments, 350 St Ann's Ave, Bronx, NY 10454",40.809320899999996,-73.9154528,Apartment complex|Real estate agency,4.8,5,Closed ⋅ Opens 9AM
+0x89c259ae3dcb7cbb:0x5d44db19ca6b817b,16 Handles,"16 Handles, 4 Pennsylvania Plaza, New York, NY 10001",40.7502552,-73.994062,Frozen yogurt shop|Frozen dessert supplier,4.0,17,
+0x89c25954d83657f5:0xa3f43230d763353a,Chemistry Creative,"Chemistry Creative, 305 Ten Eyck St, Brooklyn, NY 11206",40.711596,-73.93679759999999,Video production service,4.7,8,Closed ⋅ Opens 10AM
+0x89c259112cdad659:0x24ff171757cec7d6,"Sheetal Deo, DO","Sheetal Deo, DO, 44 E 32nd St 8th Floor, New York, NY 10016",40.7458692,-73.9829669,Doctor,5.0,44,Closed ⋅ Opens 8AM
+0x89c25850f245bf89:0xc7961f4e96ee8bb0,Ruby Et Violette,"Ruby Et Violette, 2451 46th St, Astoria, NY 11103",40.7668156,-73.90593129999999,Bakery,1.8,13,
+0x89c2b9d44e769487:0xcc3cec609abf16f6,White Oak Farm,"White Oak Farm, 680 Croton Lake Rd, Yorktown Heights, NY 10598",41.236317,-73.791055,Store,4.3,18,Closed ⋅ Opens 10AM Sat
+0x89c24509358a9e0d:0x736d18718415837f,Big Tonys Barber Life,"Big Tonys Barber Life, 1009 Avenue Z, Brooklyn, NY 11235",40.587471,-73.960016,Barber shop,5.0,34,Closed ⋅ Opens 10AM
+0x89c2446442108de9:0x4f4f17d639fc10c9,H&R Block,"H&R Block, 1421 Sheepshead Bay Rd, Brooklyn, NY 11235",40.587593999999996,-73.95454289999999,Tax preparation service|Tax consultant,4.8,48,
+0x89c2b2374fc6ccdd:0x5da4c4edfaf9c2f,Aunt B's Yogurt Bar,"Aunt B's Yogurt Bar, 325 NY-100, Somers, NY 10589",41.3265162,-73.6882096,Frozen yogurt shop|Dessert shop|Ice cream shop,4.2,8,Permanently closed
+0x89c2b230e94a4e73:0x7a2475e2893e938b,Bridgham Barr Orthodontics,"Bridgham Barr Orthodontics, 293 NY-100, Somers, NY 10589",41.319449,-73.690721,Orthodontist,5.0,126,Closed ⋅ Opens 8:30AM
+0x89c2b2445a49b3d1:0x8d075aa820128405,Sunshine Dry Cleaners at LINCOLNDALE,"Sunshine Dry Cleaners at LINCOLNDALE, 155 US-202, Somers, NY 10589",41.327375599999996,-73.7194687,Dry cleaner|Cleaning service|Laundromat|Laundry|Laundry service,5.0,3,Closed ⋅ Opens 7AM
+0x89c2b21c736e6819:0x31d6fe74afd71ffa,Justwood Floors,"Justwood Floors, 3 Morris Rd, North Salem, NY 10560",41.3063242,-73.66918439999999,Wood floor installation service,5.0,3,
+0x89c2601317bf4921:0x8341e95f70d94092,The New York Fertility Center,"The New York Fertility Center, 42-31 Colden St Suite 202, Queens, NY 11355",40.7539009,-73.8261514,Obstetrician-gynecologist,4.6,48,Closed ⋅ Opens 8AM
+0x89c26013b6df8c01:0x5d77ad18e0ab92ef,"Dr. Wai-Kuen J. Lam, MD","Dr. Wai-Kuen J. Lam, MD, 136-30 Maple Ave, Flushing, NY 11355",40.7555633,-73.82707169999999,Doctor,4.0,7,
+0x89c2610760ee3b03:0xdee28e32e894e436,Glaze-A-Riffic,"Glaze-A-Riffic, 180-18 Union Tpke, Flushing, NY 11366",40.7269535,-73.7873755,Pottery classes,5.0,15,Closed ⋅ Opens 11AM Fri
+0x89c259a6748eaaab:0x29d88f2eaa2d6471,The New York Fertility Center,"The New York Fertility Center, 1160 Broadway suite 308, New York, NY 10001",40.7446382,-73.98858129999999,Obstetrician-gynecologist,4.9,8,Closed ⋅ Opens 8AM
+0x89c258e8de36cd23:0xf3381bb7dbad8416,All Sports Physical Therapy,"All Sports Physical Therapy, 903 Lexington Ave #1C, New York, NY 10065",40.767421399999996,-73.96419329999999,Physical therapist|Acupuncture clinic|Massage therapist|Physical therapy clinic|Rehabilitation center|Sports massage therapist|Sports medicine clinic,4.6,38,Closed ⋅ Opens 7AM
+0x89c25a16f8aa7623:0x1faf717030d09534,TitleVest,"TitleVest, 110 E 42nd St 10th Floor, New York, NY 10017",40.751596899999996,-73.977063,Title company|Escrow service,4.5,8,Closed ⋅ Opens 8AM
+0x89c25903dea37cb1:0xa5a4f55887fc44b8,All Sports Physical Therapy,"All Sports Physical Therapy, 370 Lexington Ave #614, New York, NY 10017",40.750761,-73.97679579999999,Physical therapy clinic|Acupuncture clinic|Massage therapist|Physical therapist|Rehabilitation center|Sports medicine clinic,4.1,15,Temporarily closed
+0x89c25ba092402bc7:0xdfb44c575cf0a112,Gino's Pizzeria,"Gino's Pizzeria, 790 Washington Ave, Brooklyn, NY 11238",40.6742735,-73.9633281,Pizza restaurant|Italian restaurant,3.3,3,Permanently closed
+0x89c259a1d98a9593:0xdbe66935b2e6a90c,Integrated Aesthetic Dentistry,"Integrated Aesthetic Dentistry, 130 E 18th St Suite 1M, New York, NY 10003",40.7361064,-73.9865382,Dentist|Cosmetic dentist|Dental hygienist|Dental implants provider|Dental laboratory|Emergency dental service|Prosthodontist|Teeth whitening service,4.9,38,Closed ⋅ Opens 8:30AM
+0x89da6c7c065298e9:0xf90bc63bd2ec91c9,Shear Obsession,"Shear Obsession, 6 Homer Ave, Cortland, NY 13045",42.601517699999995,-76.1846688,Beauty salon|Hair salon,4.9,14,
+0x89d98d1fb14e03c9:0x5a78c57354a58def,Operation Walk Syracuse,"Operation Walk Syracuse, 5824 Widewaters Pkwy, East Syracuse, NY 13057",43.0518559,-76.0599348,Orthopedic surgeon,4.7,3,
+0x89da15626034251b:0x1b19c9879084562e,East Branch Tioughnioga River,"East Branch Tioughnioga River, New York",42.677710499999996,-76.0587169,River,5.0,3,
+0x89db62335956311d:0xebd1150da71a3f07,Cemetery Pool,"Cemetery Pool, 17758 County Rd 17, Roscoe, NY 12776",41.9685409,-75.01331909999999,Parking lot,5.0,1,
+0x89da6c78fb5fc28b:0xce6f80a092129c15,Marketplace Mall,"Marketplace Mall, 64 Main St, Cortland, NY 13045",42.599055899999996,-76.1808645,Shopping mall,4.6,7,
+0x89c259a0de37a537:0x71dca87cff8bb96f,HBO Studio Productions,"HBO Studio Productions, 120 E 23rd St, New York, NY 10010",40.7396831,-73.9855853,Video production service,4.1,18,
+0x89d360807867436d:0x91c44852e0384b78,Destino's Pizzeria,"Destino's Pizzeria, 3909 Creek Rd, Youngstown, NY 14174",43.223600999999995,-79.017302,Pizza restaurant|Italian restaurant,2.5,4,Permanently closed
+0x89d360444bbf2ec5:0x107ffde37cea7bbe,Rich Burns Certified Collision,"Rich Burns Certified Collision, 3694 Lutts Rd, Youngstown, NY 14174",43.234004899999995,-78.9880999,Auto body shop,5.0,13,Closed ⋅ Opens 8AM
+0x89d941a66bf86229:0xf2c6294d64990105,Julie Diehl Salon,"Julie Diehl Salon, 2 New Hartford St, New York Mills, NY 13417",43.094387,-75.2995528,Beauty salon,4.9,28,Closed ⋅ Opens 8AM
+0x89d98f8ac1c5dbd3:0x90100ef0111e9ddd,Chittenango Family Dental,"Chittenango Family Dental, 1386 W Genesee St, Chittenango, NY 13037",43.0482729,-75.90190919999999,Dentist|Cosmetic dentist|Emergency dental service|Teeth whitening service,4.3,18,Closed ⋅ Opens 7AM
+0x89d942ba36e0d605:0x2501a94c57850fe8,Paris Hill Fire Co,"Paris Hill Fire Co, 2846 NY-12, Paris, NY 13456",43.000871599999996,-75.3154223,Fire station,5.0,2,
+0x89c2f9ff40ec7847:0x77cf0b29cc796ac7,Kubler Electric Inc,,40.5527976,-73.6735155,Electrician|Service establishment,5.0,6,Closed ⋅ Opens 8AM
+0x89c24ddfb1048633:0x4da5ee38f6cecea6,Oh Oh El Coquito!,"Oh Oh El Coquito!, 208 Clove Rd, Staten Island, NY 10310",40.6351687,-74.1264095,Fast food restaurant,5.0,8,Closed ⋅ Opens 11AM
+0x89e06de55d3a0617:0xf193a5940a9cfc9,Family Dollar,"Family Dollar, 8648 NY-22 Ste 3, Granville, NY 12832",43.3965507,-73.26224719999999,Dollar store|Clothing store|Discount store|Discount supermarket|School supply store|Tobacco shop|Toy store,3.7,15,Closed ⋅ Opens 9AM
+0x89e0736c9c7df2a9:0x5def64556338f1c5,North Granville United Methodist Church,"North Granville United Methodist Church, 10344 NY-22, North Granville, NY 12854",43.4505184,-73.34932359999999,United Methodist church,4.5,2,
+0x4ccb419a8cda4a55:0x7f9fe7bc2fbdbe1f,Big Tupper Lake Marina,"Big Tupper Lake Marina, 1674 NY-30, Tupper Lake, NY 12986",44.196152,-74.48053999999999,Marina,5.0,5,
+0x4ccb053b192b8ffd:0x808d2d3cd70f3cf5,Allen Hoyt Building,"Allen Hoyt Building, 146 Trudeau Rd, Saranac Lake, NY 12983",44.348799,-74.130827,Home builder,5.0,1,
+0x89c25bb23e0eec35:0xe8a6498dea29132b,Juice Press,"Juice Press, 292 Ashland Pl, Brooklyn, NY 11217",40.6861719,-73.97870549999999,Juice shop|Health food restaurant|Health food store|Organic food store,3.4,25,Closed ⋅ Opens 7AM
+0x89c25ab959625fbd:0x3a660bdc8c950b90,Grove Studio Method,"Grove Studio Method, 167 41st St, Brooklyn, NY 11232",40.654842099999996,-74.0119062,Recording studio|Event venue,5.0,1,
+0x89c25bb04a3425eb:0x30f2f0c4af4a119c,Genuine Deli,"Genuine Deli, 698 Fulton St, Brooklyn, NY 11217",40.6859775,-73.97389729999999,Deli,4.0,5,Closed ⋅ Opens 8AM
+0x89c25ae289acfd71:0xb4b275946e3a266c,Brooklyn Cleaner & Tailor,"Brooklyn Cleaner & Tailor, 421 7th Ave, Corner of, 14th St, Brooklyn, NY 11215",40.6638863,-73.98377049999999,Dry cleaner|Tailor,4.6,18,Closed ⋅ Opens 7:30AM
+0x89c25be03c27609f:0x36709cb1b16b3811,Adelso Clasico Tailor,"Adelso Clasico Tailor, 167 Havemeyer St, Brooklyn, NY 11211",40.7109875,-73.9577649,Tailor,4.6,8,Temporarily closed
+0x89c25b373b8ec23b:0xd503977618b3dde3,Habibi Halal Gyro & Restaurant,"Habibi Halal Gyro & Restaurant, 563 Coney Island Ave, Brooklyn, NY 11218",40.6436103,-73.96978709999999,Fast food restaurant,5.0,8,Closed ⋅ Opens 9AM
+0x89c258945994e09f:0xe14af59bef003922,Gemini G.E.L. at Joni Moisant Weyl,"Gemini G.E.L. at Joni Moisant Weyl, 535 W 24th St, New York, NY 10011",40.7491859,-74.0052695,Art gallery,5.0,3,Closed ⋅ Opens 10AM
+0x89d6ad4f119fa35d:0x20a877905085160,Zoom Drain,,42.9177441,-77.53892929999999,Plumber|Drainage service|Service establishment,4.9,38,Open 24 hours
+0x89d6b132398d47b9:0x74bef6ac6bc96b71,United Oxygen & Medical Equipment,"United Oxygen & Medical Equipment, 1590 W Ridge Road StoneRidge Plaza, Rochester, NY 14615",43.2067743,-77.6652081,Medical equipment supplier|Hospital equipment and supplies|Medical supply store|Motor scooter dealer|Oxygen equipment supplier,4.0,27,Closed ⋅ Opens 8:30AM
+0x89c26321a3efcfe9:0x962f89abf63762db,Royal Way Health Food,"Royal Way Health Food, 926 Hempstead Turnpike, Franklin Square, NY 11010",40.7074469,-73.674646,Health food store|Frozen yogurt shop|Juice shop|Vitamin & supplements store,4.8,67,Closed ⋅ Opens 1PM
+0x89c25925142e3769:0xb7e41ca282e99f0d,Small Bus Tours New York City,"Small Bus Tours New York City, 57 W 57th St, New York, NY 10019",40.7644993,-73.9768162,Bus tour agency,5.0,8,
+0x89c259063d62f499:0x5b5cab85882fd605,Caliente Cab Co,"Caliente Cab Co, 488 3rd Ave, New York, NY 10016",40.745304,-73.978768,Restaurant|Mexican restaurant,3.6,36,Permanently closed
+0x89c259789087b6fd:0x11b22f4a8daff9b3,Grace Heaven Organic Salon,"Grace Heaven Organic Salon, 226 E 3rd St, New York, NY 10009",40.7221395,-73.982185,Beauty salon,5.0,1,
+0x89c25ba54eb2c3e1:0xd1d5b045f3e15f54,Pho NewYork,"Pho NewYork, 73 Mulberry St, New York, NY 10013",40.7163288,-73.9993946,Vietnamese restaurant,4.0,18,Permanently closed
+0x89e84679215d8d33:0xcf3bc6e1792ff7d4,Peds First Pediatrics,"Peds First Pediatrics, 2799 NY-112 #11, Medford, NY 11763",40.825323999999995,-72.993253,Medical clinic|Pediatrician,4.3,68,Closed ⋅ Opens 8:30AM
+0x89e8495d7ffc42af:0x2914827b2b2664ba,Kell's Kitchen: Deli & More,"Kell's Kitchen: Deli & More, 140 River Ave, Patchogue, NY 11772",40.7597313,-73.02219459999999,Deli,4.8,38,Closed ⋅ Opens 7AM
+0x89e840aa95aa565b:0xab98e2fc368b5ea2,Kiddie Academy® of East Setauket,"Kiddie Academy® of East Setauket, 10 Research Way, Setauket- East Setauket, NY 11733",40.9012227,-73.08578279999999,Day care center|Child care agency,5.0,28,Closed ⋅ Opens 6:30AM
+0x89e832f3ef7299f9:0x7099856d05a6137d,Serious Chocolate,"Serious Chocolate, 3 W Main St, Bay Shore, NY 11706",40.7215554,-73.24814719999999,Chocolate shop,5.0,2,Permanently closed
+0x89e860510594447f:0x34f3d307df02a4d9,North Shore Horse Rescue,"North Shore Horse Rescue, 2330 Sound Ave, Baiting Hollow, NY 11933",40.9581909,-72.74981679999999,Animal rescue service,4.5,17,Closed ⋅ Opens 10AM
+0x89e837aa61c242c1:0xe4fccb41fe06b1e6,"FIER LAW OFFICE, P.C","FIER LAW OFFICE, P.C, 160-2 Remington Blvd, Ronkonkoma, NY 11779",40.791474099999995,-73.1337557,Law firm,4.1,8,
+0x89c2cc44835d69b1:0xbb53e5b04e614ca4,Ward & Garvey Insurance,"Ward & Garvey Insurance, 270 Main St, Highland Falls, NY 10928",41.3698025,-73.9655322,Insurance agency,5.0,2,Closed ⋅ Opens 8:30AM
+0x89d2beda958a81d3:0x9a7a53ec7ed976ab,N.E.H.S. HARDWARE,"N.E.H.S. HARDWARE, 559 Railroad Ave, Cherry Creek, NY 14723",42.295974799999996,-79.0980371,Store,4.9,45,Closed ⋅ Opens 8AM
+0x89d2bf1ccd895d09:0x7b6cc069a14adb1a,D&M Heating & Cooling LLC,"D&M Heating & Cooling LLC, 534 Maple Ave, Cherry Creek, NY 14723",42.300093,-79.0951017,Heating contractor,5.0,1,Open ⋅ Closes 4:30AM ⋅ Reopens 8AM
+0x89d2bd756a9870c1:0x55b2c976da7fbcea,Colquhoun’s Ice Cream,"Colquhoun’s Ice Cream, 5543 US-62, Conewango Valley, NY 14726",42.24008,-79.031622,Ice cream shop,5.0,2,Closed ⋅ Opens 4PM
+0x89d2ab8f7963b951:0x86de18e4f4ffb474,Met Life,"Met Life, 3189 NY-430, Bemus Point, NY 14712",42.124184299999996,-79.3235385,Insurance agency,2.5,2,
+0x89e840f01ceabe49:0xa7f76c89e27288b5,Distinctive Dentistry of Long Island,"Distinctive Dentistry of Long Island, 140 Terryville Rd, Port Jefferson Station, NY 11776",40.924577,-73.053169,Dentist,5.0,208,Closed ⋅ Opens 9AM
+0x89e842a665c7a5b3:0x98a8a60b0dc84fee,Lasting Treasures,"Lasting Treasures, 757 NY-25A, Rocky Point, NY 11778",40.9481044,-72.91283279999999,,5.0,1,Permanently closed
+0x89c28179a7691c81:0x9273c741111f591d,"Landauer Medstar, an AdaptHealth company","Landauer Medstar, an AdaptHealth company, 285 Robbins Ln, Syosset, NY 11791",40.7987885,-73.5162315,Medical supply store,1.5,47,Closed ⋅ Opens 9AM
+0x89e840839fa828a7:0x57e7bdf226931f51,"Carl Bongiorno & Sons, Inc.","Carl Bongiorno & Sons, Inc., 5 Kasper Ct, Setauket- East Setauket, NY 11733",40.93235,-73.0826642,Landscape designer|Excavating contractor|Landscape architect|Landscaper|Masonry contractor|Snow removal service,5.0,3,

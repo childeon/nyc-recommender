@@ -1,0 +1,11 @@
+metric,value
+metadata_rows,272189
+closed_metadata_rows_skipped,19309
+catalog_places,944
+match_candidate_rows,499
+matched_catalog_places_all_confidence,477
+matched_catalog_places_high_medium,451
+high_confidence_matches,437
+medium_confidence_matches,14
+weak_confidence_matches,26
+top_ucsd_categories,Restaurant: 19316; Bar: 7925; Fast food restaurant: 6648; Auto repair shop: 6334; Pizza restaurant: 6223; Coffee shop: 5996; Delivery Restaurant: 5811; Grocery store: 5726; Beauty salon: 5435; Takeout Restaurant: 5433; American restaurant: 5286; Bakery: 4998; Clothing store: 4944; Cafe: 4828; Tourist attraction: 4825

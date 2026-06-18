@@ -1,0 +1,9 @@
+metric,value
+review_rows_streamed,33459761
+retained_review_rows,604890
+matched_gmap_ids_used,450
+unique_users,388249
+unique_places_with_reviews,450
+users_with_2plus_matched_reviews,104480
+places_with_5plus_reviews,444
+rating_distribution,1: 11927; 2: 9893; 3: 37205; 4: 125123; 5: 420742

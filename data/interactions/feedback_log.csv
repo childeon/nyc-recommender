@@ -1,0 +1,3 @@
+session_id,user_id,place_id,rank_shown,model_version,shown,clicked,saved,visited,dismissed,feedback_label,feedback_text,timestamp
+web_4a8684bf-a,web_user,ChIJPQiP2BFawokR9WXe3W8X3qs,1,ranker_reranker_v1,True,False,True,False,False,,,2026-06-19T00:47:09.228303+00:00
+web_4a8684bf-a,web_user,ChIJPQiP2BFawokR9WXe3W8X3qs,1,ranker_reranker_v1,True,False,True,False,False,,,2026-06-19T00:47:12.877661+00:00

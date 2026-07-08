@@ -20,5 +20,16 @@ data/model_training/
 data/model_outputs/
 data/retrieval/
 
+# Foursquare was explored and abandoned as the product catalog (too noisy).
+# Nothing in scripts/ reads these row-level files anymore - only the small
+# summary CSVs below are kept as evidence of that decision.
+data/foursquare_tsmc2014/filtered/nyc_checkins_experience_filtered.csv
+data/foursquare_tsmc2014/filtered/nyc_checkins_culture_core.csv
+data/foursquare_tsmc2014/filtered/nyc_venues_experience_filtered.csv
+data/foursquare_tsmc2014/filtered/nyc_venues_culture_core.csv
+data/entity_resolution/foursquare_google_culture_core_best_matches.csv
+data/entity_resolution/foursquare_culture_core_unmatched.csv
+data/entity_resolution/foursquare_google_culture_core_candidate_matches.csv
+
 # Keep small summaries/metrics, but ignore bulky rerun outputs by default
 data/evaluation/ab_simulation_results.csv

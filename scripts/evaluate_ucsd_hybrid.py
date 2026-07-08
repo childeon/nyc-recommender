@@ -1,9 +1,15 @@
 from __future__ import annotations
 
+import warnings
+
 import numpy as np
 import pandas as pd
 from scipy import sparse
 from sklearn.preprocessing import normalize
+
+# lightgbm's sklearn wrapper warns on every predict() call when fit and predict
+# both use plain ndarrays - harmless here, but it floods stdout across 10k users.
+warnings.filterwarnings("ignore", message="X does not have valid feature names")
 
 from evaluate_ranking import compute_metrics
 from recommender_utils import load_data
@@ -14,6 +20,7 @@ from ranking_utils import (
     SESSIONS_PATH,
     metric_ndcg_at_k,
     metric_recall_at_k,
+    minmax,
 )
 from ucsd_hybrid_utils import (
     HYBRID_CANDIDATES_PATH,
@@ -42,9 +49,12 @@ RANKER_ITEM_FEATURES = [
     "is_outdoor",
     "is_performance",
 ]
-RANKER_NEGATIVES_PER_POSITIVE = 4
-MAX_RANKER_TRAIN_USERS = 12000
+RANKER_NEGATIVES_PER_POSITIVE = 12
+RANKER_HARD_NEGATIVE_RATIO = 0.0
+MAX_RANKER_TRAIN_USERS = 30000
 RANKER_SEED = 2026
+DEFAULT_LGB_PARAMS = dict(n_estimators=400, learning_rate=0.03, num_leaves=31)
+BLEND_ALPHA = 0.20
 
 
 def catalog_feature_matrix(places: pd.DataFrame, item_stats: pd.DataFrame) -> np.ndarray:
@@ -58,6 +68,30 @@ def catalog_feature_matrix(places: pd.DataFrame, item_stats: pd.DataFrame) -> np
     return combined.to_numpy(dtype=np.float32)
 
 
+def sample_negatives(
+    rng: np.random.Generator,
+    candidate_pool: np.ndarray,
+    count: int,
+    hard_ratio: float,
+    temptation: np.ndarray,
+) -> np.ndarray:
+    """hard_ratio > 0 biases negatives toward high CF/ALS/popularity items. Tested this on a
+    validation split expecting it to force more personalization signal into the model; it
+    backfired (NDCG@10 0.11 -> 0.02 at hard_ratio=0.8) because those "hard" candidates are
+    exactly the implicit-feedback false negatives - items the user probably would like but
+    hasn't reviewed - so the model gets punished for scoring them highly. Default is 0.0."""
+    if count <= 0 or candidate_pool.size == 0:
+        return np.array([], dtype=int)
+    hard_count = min(int(round(count * hard_ratio)), candidate_pool.size)
+    hard_pool_size = min(candidate_pool.size, max(hard_count * 3, hard_count))
+    hard_candidates = candidate_pool[np.argsort(-temptation[candidate_pool])[:hard_pool_size]]
+    hard_pick = rng.choice(hard_candidates, size=min(hard_count, hard_candidates.size), replace=False) if hard_count else np.array([], dtype=int)
+    remaining_pool = np.setdiff1d(candidate_pool, hard_pick, assume_unique=False)
+    random_count = min(count - hard_pick.size, remaining_pool.size)
+    random_pick = rng.choice(remaining_pool, size=random_count, replace=False) if random_count > 0 else np.array([], dtype=int)
+    return np.concatenate([hard_pick, random_pick]).astype(int)
+
+
 def train_ucsd_ranker(
     train: pd.DataFrame,
     train_matrix: sparse.csr_matrix,
@@ -66,6 +100,10 @@ def train_ucsd_ranker(
     item_similarity: sparse.csr_matrix,
     als_similarity: sparse.csr_matrix,
     catalog_features: np.ndarray,
+    negatives_per_positive: int = RANKER_NEGATIVES_PER_POSITIVE,
+    hard_negative_ratio: float = RANKER_HARD_NEGATIVE_RATIO,
+    max_train_users: int = MAX_RANKER_TRAIN_USERS,
+    lgb_params: dict | None = None,
 ):
     try:
         import lightgbm as lgb
@@ -80,10 +118,11 @@ def train_ucsd_ranker(
     by_user = matched.groupby("user_id")
 
     users = [user_id for user_id in user_to_idx if user_id in by_user.groups]
-    if len(users) > MAX_RANKER_TRAIN_USERS:
-        users = sorted(rng.choice(users, size=MAX_RANKER_TRAIN_USERS, replace=False).tolist())
+    if len(users) > max_train_users:
+        users = sorted(rng.choice(users, size=max_train_users, replace=False).tolist())
 
     all_idx = np.arange(catalog_features.shape[0])
+    catalog_popularity = minmax(catalog_features[:, RANKER_ITEM_FEATURES.index("popularity_score")])
     x_rows: list[np.ndarray] = []
     groups: list[int] = []
     for user_id in users:
@@ -94,12 +133,13 @@ def train_ucsd_ranker(
             continue
         seen_idx = {place_to_idx[pid] for pid in user_rows["place_id"].astype(str) if pid in place_to_idx}
         negative_pool = np.setdiff1d(all_idx, np.fromiter(seen_idx, dtype=int), assume_unique=False)
-        negative_count = min(len(negative_pool), len(positive_idx) * RANKER_NEGATIVES_PER_POSITIVE)
-        negative_idx = rng.choice(negative_pool, size=negative_count, replace=False) if negative_count else np.array([], dtype=int)
+        negative_count = min(len(negative_pool), len(positive_idx) * negatives_per_positive)
 
         user_vector = train_matrix[user_to_idx[user_id]]
         cf_scores = (user_vector @ item_similarity).toarray().ravel()
         als_scores = (user_vector @ als_similarity).toarray().ravel()
+        temptation = 0.5 * minmax(cf_scores) + 0.3 * minmax(als_scores) + 0.2 * catalog_popularity
+        negative_idx = sample_negatives(rng, negative_pool, negative_count, hard_negative_ratio, temptation)
 
         example_idx = list(positive_idx) + negative_idx.tolist()
         labels = [1] * len(positive_idx) + [0] * len(negative_idx)
@@ -112,16 +152,15 @@ def train_ucsd_ranker(
 
     matrix = np.vstack(x_rows)
     x_train, y_train = matrix[:, :-1], matrix[:, -1]
+    params = {**DEFAULT_LGB_PARAMS, **(lgb_params or {})}
     ranker = lgb.LGBMRanker(
         objective="lambdarank",
         metric="ndcg",
-        n_estimators=120,
-        learning_rate=0.06,
-        num_leaves=31,
         subsample=0.85,
         colsample_bytree=0.85,
         random_state=RANKER_SEED,
         verbose=-1,
+        **params,
     )
     ranker.fit(x_train, y_train, group=groups)
     return ranker
@@ -218,6 +257,7 @@ def ucsd_retrieval_benchmark(places: pd.DataFrame, max_users: int = 10000) -> pd
     models = ["ucsd_popularity", "ucsd_item_item_cf", "ucsd_als_item_affinity"]
     if ranker is not None:
         models.append("ucsd_lightgbm_ranker")
+        models.append("ucsd_ranker_cf_blend")
     session_scores = {model: [] for model in models}
     eligible_eval_users = sorted(user_id for user_id in relevant_by_user if user_id in user_to_idx)
     if len(eligible_eval_users) > max_users:
@@ -242,7 +282,12 @@ def ucsd_retrieval_benchmark(places: pd.DataFrame, max_users: int = 10000) -> pd
         }
         if ranker is not None:
             ranker_features = np.hstack([catalog_features, cf_scores[:, None], als_scores[:, None]])
-            model_scores["ucsd_lightgbm_ranker"] = ranker.predict(ranker_features)
+            ranker_scores = ranker.predict(ranker_features)
+            model_scores["ucsd_lightgbm_ranker"] = ranker_scores
+            # the ranker alone underperforms raw CF (see scripts note above), but a light
+            # blend on top of CF beats CF alone on validation - retrieve-then-rerank, not
+            # rerank-from-scratch.
+            model_scores["ucsd_ranker_cf_blend"] = BLEND_ALPHA * minmax(ranker_scores) + (1 - BLEND_ALPHA) * minmax(cf_scores)
         for model_name, scores in model_scores.items():
             rec_idx = top_k_from_scores(scores, seen_idx, 10)
             recommended = [place_ids[idx] for idx in rec_idx]

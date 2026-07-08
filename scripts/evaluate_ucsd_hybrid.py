@@ -21,12 +21,110 @@ from ucsd_hybrid_utils import (
     HYBRID_MEMO_PATH,
     HYBRID_MODEL_COMPARISON_PATH,
     HYBRID_XGB_RECOMMENDATIONS_PATH,
+    POSITIVE_WEIGHT,
     UCSD_RETRIEVAL_METRICS_PATH,
     als_item_similarity,
     chronological_split,
+    item_statistics,
     load_high_medium_matched_ucsd,
     user_item_matrix,
 )
+
+
+RANKER_ITEM_FEATURES = [
+    "rating",
+    "popularity_score",
+    "quality_score",
+    "novelty_score",
+    "touristiness_score",
+    "is_food",
+    "is_culture",
+    "is_outdoor",
+    "is_performance",
+]
+RANKER_NEGATIVES_PER_POSITIVE = 4
+MAX_RANKER_TRAIN_USERS = 12000
+RANKER_SEED = 2026
+
+
+def catalog_feature_matrix(places: pd.DataFrame, item_stats: pd.DataFrame) -> np.ndarray:
+    base = places[RANKER_ITEM_FEATURES].copy()
+    base["rating"] = base["rating"].fillna(base["rating"].median()).astype(float)
+    for col in RANKER_ITEM_FEATURES[1:]:
+        base[col] = base[col].fillna(0).astype(float)
+    stats = item_stats.set_index("place_id").reindex(places["place_id"].astype(str)).fillna(0)
+    ucsd_cols = stats[["ucsd_review_count_score", "ucsd_positive_rate_score", "ucsd_quality_score", "ucsd_behavior_score"]]
+    combined = pd.concat([base.reset_index(drop=True), ucsd_cols.reset_index(drop=True)], axis=1)
+    return combined.to_numpy(dtype=np.float32)
+
+
+def train_ucsd_ranker(
+    train: pd.DataFrame,
+    train_matrix: sparse.csr_matrix,
+    user_to_idx: dict[str, int],
+    place_to_idx: dict[str, int],
+    item_similarity: sparse.csr_matrix,
+    als_similarity: sparse.csr_matrix,
+    catalog_features: np.ndarray,
+):
+    try:
+        import lightgbm as lgb
+    except ImportError as exc:
+        raise SystemExit(
+            "lightgbm is required for the real UCSD ranker. Install dependencies with "
+            "`python3 -m pip install -r requirements.txt`."
+        ) from exc
+
+    rng = np.random.default_rng(RANKER_SEED)
+    matched = train[train["place_id"].astype(str).isin(place_to_idx)]
+    by_user = matched.groupby("user_id")
+
+    users = [user_id for user_id in user_to_idx if user_id in by_user.groups]
+    if len(users) > MAX_RANKER_TRAIN_USERS:
+        users = sorted(rng.choice(users, size=MAX_RANKER_TRAIN_USERS, replace=False).tolist())
+
+    all_idx = np.arange(catalog_features.shape[0])
+    x_rows: list[np.ndarray] = []
+    groups: list[int] = []
+    for user_id in users:
+        user_rows = by_user.get_group(user_id)
+        positive_ids = user_rows.loc[user_rows["implicit_weight"].astype(float) >= POSITIVE_WEIGHT, "place_id"].astype(str)
+        positive_idx = {place_to_idx[pid] for pid in positive_ids if pid in place_to_idx}
+        if not positive_idx:
+            continue
+        seen_idx = {place_to_idx[pid] for pid in user_rows["place_id"].astype(str) if pid in place_to_idx}
+        negative_pool = np.setdiff1d(all_idx, np.fromiter(seen_idx, dtype=int), assume_unique=False)
+        negative_count = min(len(negative_pool), len(positive_idx) * RANKER_NEGATIVES_PER_POSITIVE)
+        negative_idx = rng.choice(negative_pool, size=negative_count, replace=False) if negative_count else np.array([], dtype=int)
+
+        user_vector = train_matrix[user_to_idx[user_id]]
+        cf_scores = (user_vector @ item_similarity).toarray().ravel()
+        als_scores = (user_vector @ als_similarity).toarray().ravel()
+
+        example_idx = list(positive_idx) + negative_idx.tolist()
+        labels = [1] * len(positive_idx) + [0] * len(negative_idx)
+        for idx, label in zip(example_idx, labels):
+            x_rows.append(np.append(catalog_features[idx], [cf_scores[idx], als_scores[idx], label]))
+        groups.append(len(example_idx))
+
+    if not x_rows:
+        return None
+
+    matrix = np.vstack(x_rows)
+    x_train, y_train = matrix[:, :-1], matrix[:, -1]
+    ranker = lgb.LGBMRanker(
+        objective="lambdarank",
+        metric="ndcg",
+        n_estimators=120,
+        learning_rate=0.06,
+        num_leaves=31,
+        subsample=0.85,
+        colsample_bytree=0.85,
+        random_state=RANKER_SEED,
+        verbose=-1,
+    )
+    ranker.fit(x_train, y_train, group=groups)
+    return ranker
 
 
 HYBRID_CANDIDATE_SCORE_COLUMNS = {
@@ -111,8 +209,15 @@ def ucsd_retrieval_benchmark(places: pd.DataFrame, max_users: int = 10000) -> pd
         if str(place_id) in place_to_idx:
             popularity[place_to_idx[str(place_id)]] = float(score)
 
+    catalog_features = catalog_feature_matrix(places, item_statistics(places, train))
+    ranker = train_ucsd_ranker(
+        train, train_matrix, user_to_idx, place_to_idx, item_similarity, als_similarity_sparse, catalog_features
+    )
+
     rows = []
     models = ["ucsd_popularity", "ucsd_item_item_cf", "ucsd_als_item_affinity"]
+    if ranker is not None:
+        models.append("ucsd_lightgbm_ranker")
     session_scores = {model: [] for model in models}
     eligible_eval_users = sorted(user_id for user_id in relevant_by_user if user_id in user_to_idx)
     if len(eligible_eval_users) > max_users:
@@ -128,11 +233,16 @@ def ucsd_retrieval_benchmark(places: pd.DataFrame, max_users: int = 10000) -> pd
         if not relevant_idx:
             continue
         user_vector = train_matrix[user_to_idx[user_id]]
+        cf_scores = (user_vector @ item_similarity).toarray().ravel()
+        als_scores = (user_vector @ als_similarity_sparse).toarray().ravel()
         model_scores = {
             "ucsd_popularity": popularity,
-            "ucsd_item_item_cf": (user_vector @ item_similarity).toarray().ravel(),
-            "ucsd_als_item_affinity": (user_vector @ als_similarity_sparse).toarray().ravel(),
+            "ucsd_item_item_cf": cf_scores,
+            "ucsd_als_item_affinity": als_scores,
         }
+        if ranker is not None:
+            ranker_features = np.hstack([catalog_features, cf_scores[:, None], als_scores[:, None]])
+            model_scores["ucsd_lightgbm_ranker"] = ranker.predict(ranker_features)
         for model_name, scores in model_scores.items():
             rec_idx = top_k_from_scores(scores, seen_idx, 10)
             recommended = [place_ids[idx] for idx in rec_idx]

@@ -56,6 +56,27 @@ Current audit results:
 
 This is strong enough to use UCSD as a real collaborative-filtering supplement. The hybrid modeling pass now uses UCSD-derived behavior priors while keeping the curated Google Places catalog as the product catalog.
 
+### Real-Data Evaluation
+
+The table in [Model Results](#model-results) below is measured on synthetic sessions. Separately, `scripts/evaluate_ucsd_hybrid.py` runs an evaluation with no synthetic data at all: a chronological (80/20 per-user) train/test split of the real UCSD reviews above, scoring whether each model recovers a user's real held-out positive reviews (rating >= 4) from their real review history.
+
+| Model | Recall@10 | NDCG@10 | MRR@10 | Coverage |
+|---|---:|---:|---:|---:|
+| **Ranker + CF blend** | **0.326** | **0.191** | **0.155** | 0.386 |
+| Item-item CF (real co-visitation) | 0.311 | 0.183 | 0.149 | 0.457 |
+| LightGBM ranker (trained on real data) | 0.205 | 0.118 | 0.096 | 0.086 |
+| ALS item affinity | 0.197 | 0.102 | 0.076 | 0.440 |
+| Popularity | 0.185 | 0.087 | 0.059 | 0.019 |
+
+10,000 evaluated users, 200,678 train / 110,627 test real interactions. Full output: `data/evaluation/ucsd_retrieval_metrics.csv`.
+
+The LightGBM ranker is trained purely on real UCSD signal (place features, real per-user item-item/ALS affinity, real review-based item stats) and evaluated against real held-out reviews — not the synthetic-session ranker used elsewhere in this project. On its own it beats popularity and ALS but not plain item-item CF, and settles on a narrower slice of the catalog (coverage ~0.09 vs. CF's 0.46) — raw co-visitation captures more of the real signal here than the extra features do on their own.
+
+Two things worth naming about how that ranker got tuned, because they're the more interesting result than the final table:
+
+- **Hard-negative mining backfired.** The instinct was to make training negatives harder (sampling unclicked items that already score well on CF/ALS/popularity) so the model would be forced to lean on personalization instead of just learning "recommend generically good places." Tested on a validation split carved out of the training data (the real test set was never touched during tuning): NDCG@10 dropped from 0.11 to 0.02 as the negative sampling got harder. Those "hard negatives" are exactly the implicit-feedback false negatives — places a user probably would like but simply hasn't reviewed yet — so the model was being punished for correctly scoring them highly. Plain random negative sampling won.
+- **Blending beat replacing.** Rather than trying to get the ranker to out-predict CF outright, reranking CF's output with a 20%-ranker / 80%-CF blend (`ucsd_ranker_cf_blend` in `scripts/evaluate_ucsd_hybrid.py`) beats pure CF on every ranking metric on the held-out test set. This is the same retrieve-then-rerank pattern the rest of this project already uses (`scripts/recommendation_service.py` blends ranker scores with candidate scores the same way) — it's a case for combining a weak learned signal with a strong heuristic instead of discarding either.
+
 ## Architecture
 
 ```text
@@ -199,7 +220,7 @@ This is not used for retraining yet. It is the contract for future first-party p
 
 ## Limitations
 
-- Interactions are synthetic, so offline lift is not proof of real user behavior.
+- The main model comparison uses synthetic interactions, so that offline lift is not proof of real user behavior. The [Real-Data Evaluation](#real-data-evaluation) section is measured on real UCSD reviews instead, but those are historical review visits, not in-app itinerary behavior, and only cover a 451-place subset of the catalog.
 - The deterministic reranker is LLM-contract-compatible, but does not call an LLM in v1.
 - Travel time is approximated with haversine distance, not Maps routing.
 - Opening hours and closed-place freshness are not yet enforced in serving.
@@ -213,11 +234,3 @@ This is not used for retraining yet. It is the contract for future first-party p
 4. Retrain rankers with real feedback once enough interactions exist.
 5. Optionally add a real LLM reranker behind the existing contract.
 6. Add map routing, hours filtering, and stronger neighborhood parsing.
-
-## Resume Bullets
-
-- Built a multi-stage NYC place recommendation system combining collaborative filtering, content retrieval, sequential embeddings, two-tower retrieval, LightGBM LambdaRank, and deterministic LLM-style reranking.
-- Engineered place, user-profile, query, context, and cross features including travel-time fit, novelty, touristiness, semantic similarity, and food/culture balance.
-- Evaluated recommendation quality with Recall@10, NDCG@10, MRR@10, coverage, novelty, diversity, cold-start slices, and travel-constraint violations.
-- Simulated an offline A/B test comparing popularity, LambdaRank, and reranked recommendations with save-rate lift, guardrail metrics, and statistical-test rehearsal.
-- Shipped a local FastAPI service and custom HTML frontend with natural-language ranking, model comparison, explanations, and save/dismiss/visited feedback logging.
